@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WeeClay — Charming Clay Miniatures</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container header__inner">
+
+    <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+    <label class="burger" for="nav-toggle" aria-label="Open menu">
+      <span></span>
+    </label>
+
+    <a href="#" class="logo-link">
+      <img src="img/weeclay.png" alt="WeeClay Logo" class="logo-img">
+    </a>
+
+    <nav class="nav">
+      <ul class="menu">
+       <li><a href="#shop">Shop</a></li>
+       <li><a href="#about">About Us</a></li>
+       <li><a href="#process">Our Process</a></li>
+       <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="#" class="cart-link"><img src="img/basket.svg" alt="Cart"></a>
+  </div>
+</header>
+
+  <main>
+    <!-- Головний банер -->
+    <section class="hero">
+      
+      <!-- Коричневий блок з текстом -->
+      <div class="hero__text-box">
+        <h1 class="hero__title">Charming Clay<br>Miniatures</h1>
+        <a class="btn btn--accent" href="#">Shop Now!</a>
+        <p class="hero__text">Highly detailed, down to the smallest touch</p>
+      </div>
+
+      <!-- Велике фото -->
+      <div class="hero__photo">
+        <img src="img/hands.jpg" alt="Hands sculpting clay" width="1600" height="1048">
+      </div>
+
+    </section>
+    <section class="bestsellers" id="shop">
+      <div class="container">
+        <h2 class="bestsellers__title">Bestsellers</h2>
+        <div class="bestsellers__inner">
+        <article class="card">
+         <div class="card__img-box">
+          <img src="img/best1.png" alt="Baby Lamb" width="380" height="480" loading="lazy" decoding="async">
+         </div>
+  
+         <div class="card__text-box">
+          <h3 class="card__title">Baby Lamb</h3>
+          <span class="card__price">10€</span>
+         </div>
+        </article>
+
+
+          <article class="card">
+         <div class="card__img-box">
+          <img src="img/best2.png" alt="Starry Vase" width="380" height="480" loading="lazy" decoding="async">
+         </div>
+  
+         <div class="card__text-box">
+          <h3 class="card__title">Starry Vase</h3>
+          <span class="card__price">12€</span>
+         </div>
+        </article>
+
+        <article class="card">
+         <div class="card__img-box">
+          <img src="img/best3.png" alt="Sleeping Fawn" width="380" height="480" loading="lazy" decoding="async">
+         </div>
+         
+         <div class="card__text-box">
+          <h3 class="card__title">Sleeping Fawn</h3>
+          <span class="card__price">10€</span>
+         </div>
+        </article>
+          
+
+        <article class="card">
+         <div class="card__img-box">
+          <img src="img/best4.png" alt="Pup Pendant" width="380" height="480" loading="lazy" decoding="async">
+         </div>
+  
+         <div class="card__text-box">
+          <h3 class="card__title">Pup Pendant</h3>
+          <span class="card__price">8€</span>
+         </div>
+        </article>
+          
+
+        <article class="card">
+         <div class="card__img-box">
+          <img src="img/best5.png" alt="Grumpy Lamb" width="380" height="480" loading="lazy" decoding="async">
+         </div>
+  
+         <div class="card__text-box">
+          <h3 class="card__title">Grumpy Lamb</h3>
+          <span class="card__price">10€</span>
+         </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo">
+  <div class="container promo__inner">
+    <h2 class="promo__title">Want your own miniature?</h2>
+    <p class="promo__text">We make custom pieces from your photos.</p>
+    <a class="btn btn--accent" href="#shop">Shop Now!</a>
+  </div>
+</section>
+
+    <section class="about" id="about">
+  <div class="container about__inner">
+    
+    <!-- Ліва колонка: Фотографія -->
+    <div class="about__photo">
+      <img src="img/fox.webp" alt="Artisan painting a clay fox" width="1000" height="869" loading="lazy" decoding="async">
+    </div>
+
+    <!-- Права колонка: Весь текст -->
+    <div class="about__content">
+      <h2 class="about__title">About Us</h2>
+      
+      <div class="about__text">
+        <p>For 7 years, our artisan team has hand-crafted highly detailed clay miniatures.</p>
+        <p>We pour our hearts into every creation, ensuring that each piece is painted with precision and care.</p>
+        <p>With over 1,000 orders delivered, our guaranteed quality brings a touch of magic to your home.</p>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+
+<section class="hero-video">
+  <video class="hero-video__media"
+         src="video/weeclay.mp4"
+         poster="img/video-poster.jpg"
+         autoplay muted loop playsinline
+         aria-hidden="true"></video>
+
+  <div class="container hero-video__inner">
+    <h2 class="hero-video__title">How we make our clay miniatures</h2>
+    <a class="btn btn--accent" href="#process">Our Process</a>
+  </div>
+</section>
+
+    <section class="process" id="process">
+      <div class="container">
+        <h2 class="process__title">Our Process</h2>
+        
+        <div class="process-steps">
+          <article class="step">
+            <img src="img/pr1.svg" alt="Prepare">
+            <p class="step__text">1. Prepare: Sizing & Kneading</p>
+          </article>
+          
+          <article class="step">
+            <img src="img/pr2.svg" alt="Sculpt">
+            <p class="step__text">2. Sculpt: Micro-Detailing</p>
+          </article>
+
+          <article class="step">
+            <img src="img/pr3.svg" alt="Fire">
+            <p class="step__text">3. Fire: Slow Baking</p>
+          </article>
+
+          <article class="step">
+            <img src="img/pr4.svg" alt="Finish">
+            <p class="step__text">4. Finish: Hand-Painting & Glazing</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2 class="pricing__title">Pricing &amp; Crafting Time</h2>
+        <div class="pricing__grid">
+
+  <article class="plan">
+    <h3 class="plan__name">Mini Figurine</h3>
+    <p class="plan__price">10 <span>€</span></p>
+    <ul class="plan__list">
+      <li>Animal figurine, 4–5 cm</li>
+      <li>Hand-painted details</li>
+      <li>Ready in 3–4 days</li>
+    </ul>
+    <a class="btn btn--ghost plan__btn" href="#subscribe">Order</a>
+  </article>
+
+  <article class="plan plan--featured">
+    <span class="plan__badge">Most popular</span>
+    <h3 class="plan__name">Custom Pet</h3>
+    <p class="plan__price">22 <span>€</span></p>
+    <ul class="plan__list">
+      <li>Made from your photo</li>
+      <li>5–7 cm, hand-painted &amp; glazed</li>
+      <li>Ready in 7–10 days</li>
+    </ul>
+    <a class="btn btn--primary plan__btn" href="#subscribe">Order</a>
+  </article>
+
+  <article class="plan">
+    <h3 class="plan__name">Duo Set</h3>
+    <p class="plan__price">35 <span>€</span></p>
+    <ul class="plan__list">
+      <li>Two miniatures or a couple set</li>
+      <li>6–8 cm, hand-painted</li>
+      <li>Ready in 10–14 days</li>
+    </ul>
+    <a class="btn btn--ghost plan__btn" href="#subscribe">Order</a>
+  </article>
+
+</div>
+
+<h3 class="pricing__subtitle">Full price list</h3>
+        <div class="table-wrap">
+          <table class="price-table">
+            <caption>Prices are listed in EUR. Custom pieces require a reference photo; shipping is calculated separately.</caption>
+
+            <thead>
+              <tr>
+                <th scope="col">Miniature Type</th>
+                <th scope="col">Approx. Size</th>
+                <th scope="col">Crafting Time</th>
+                <th scope="col">Price</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <th scope="row">Clay Pendant (e.g. Pup Pendant)</th>
+                <td>2–3 cm</td>
+                <td>2–3 days</td>
+                <td>8€</td>
+              </tr>
+              <tr>
+                <th scope="row">Animal Figurine (e.g. Baby Lamb)</th>
+                <td>4–5 cm</td>
+                <td>3–4 days</td>
+                <td>10€</td>
+              </tr>
+              <tr>
+                <th scope="row">Mini Vase (e.g. Starry Vase)</th>
+                <td>5–6 cm</td>
+                <td>4–5 days</td>
+                <td>12€</td>
+              </tr>
+              <tr>
+                <th scope="row">Custom Pet Miniature (from photo)</th>
+                <td>5–7 cm</td>
+                <td>7–10 days</td>
+                <td>22€</td>
+              </tr>
+              <tr>
+                <th scope="row">Custom Duo / Couple Set</th>
+                <td>6–8 cm</td>
+                <td>10–14 days</td>
+                <td>35€</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="subscribe" id="subscribe">
+      <div class="container">
+        <h2 class="subscribe__title">Join Our Clay Family!</h2>
+        <p class="subscribe__text">Stay updated, get 10% off your first order,<br>or request a custom miniature</p>
+
+        <form class="subscribe-form" action="https://formspree.io/f/xvkabzky" method="post">
+          <input type="hidden" name="_subject" value="New request from WeeClay website">
+
+          <!-- Пастка для спам-ботів (людина її не бачить) -->
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"
+                 aria-hidden="true" style="position:absolute; left:-9999px">
+          <fieldset class="subscribe-form__group">
+            <legend class="subscribe-form__legend">Your Contact Details</legend>
+
+            <label class="subscribe-form__label" for="sub-name">Name</label>
+            <input class="subscribe-form__input" type="text" id="sub-name" name="name"
+                   placeholder="Anna" required>
+
+            <label class="subscribe-form__label" for="sub-phone">Phone</label>
+            <input class="subscribe-form__input" type="tel" id="sub-phone" name="phone"
+                   placeholder="+380971234567"
+                   pattern="\+?[0-9]{10,13}"
+                   title="Enter a phone number in the format +380971234567"
+                   required>
+
+            <label class="subscribe-form__label" for="sub-email">Email</label>
+            <input class="subscribe-form__input" type="email" id="sub-email" name="email"
+                   placeholder="you@gmail.com" required>
+          </fieldset>
+
+          <fieldset class="subscribe-form__group">
+            <legend class="subscribe-form__legend">Order Preferences</legend>
+
+            <label class="subscribe-form__label" for="sub-category">What are you interested in?</label>
+            <select class="subscribe-form__input" id="sub-category" name="category">
+              <option value="">Just newsletter &amp; 10% off</option>
+              <option value="figurine">Animal Figurine</option>
+              <option value="vase">Mini Vase</option>
+              <option value="pendant">Clay Pendant</option>
+              <option value="custom">Custom Miniature from Photo</option>
+            </select>
+
+            <label class="subscribe-form__label" for="sub-date">Desired delivery date</label>
+            <input class="subscribe-form__input" type="date" id="sub-date" name="date">
+
+            <label class="subscribe-form__label" for="sub-photo">Reference photo (optional)</label>
+            <input class="subscribe-form__input" type="file" id="sub-photo" name="photo" accept="image/*">
+
+            <label class="subscribe-form__label" for="sub-note">Comment or custom idea</label>
+            <textarea class="subscribe-form__input" id="sub-note" name="note"
+                      rows="4" minlength="10" maxlength="500"
+                      placeholder="Tell us about the miniature you'd like..."></textarea>
+          </fieldset>
+
+          <fieldset class="subscribe-form__group">
+            <legend class="subscribe-form__legend">How should we contact you?</legend>
+
+            <div class="subscribe-form__option">
+              <input type="radio" id="contact-email" name="contact" value="email" checked>
+              <label for="contact-email">Email</label>
+            </div>
+
+            <div class="subscribe-form__option">
+              <input type="radio" id="contact-phone" name="contact" value="phone">
+              <label for="contact-phone">Phone call</label>
+            </div>
+
+            <div class="subscribe-form__option">
+              <input type="radio" id="contact-inst" name="contact" value="instagram">
+              <label for="contact-inst">Instagram DM</label>
+            </div>
+          </fieldset>
+
+          <div class="subscribe-form__agree">
+            <input type="checkbox" id="sub-agree" name="agree" required>
+            <label for="sub-agree">I agree to the processing of my personal data</label>
+          </div>
+
+          <p class="subscribe-form__privacy">
+            We only use your contact details to reply to your request and send your 10% welcome discount. We never share your data with third parties.
+          </p>
+
+          <button class="btn btn--primary subscribe__btn" type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+    <div class="footer__col">
+      <h3 class="footer__title">Users</h3>
+      <ul>
+        <li><a href="#subscribe">Login</a></li>
+        <li><a href="#shop">Orders</a></li>
+        <li><a href="#shop">Cart</a></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3 class="footer__title">Customer Service</h3>
+      <ul>
+        <li><a href="#">Payment</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Returns</a></li>
+      </ul>
+    </div>
+
+      <div class="footer__col">
+        <h3 class="footer__title">Contacts</h3>
+        <ul class="footer__contacts">
+          <li>
+            <img src="img/post.svg" alt="Email" class="footer__icon">
+            <span>weelclay@gmail.com</span>
+          </li>
+          <li>
+            <img src="img/telephone.svg" alt="Phone" class="footer__icon">
+            <span>+(38)0358396690</span>
+          </li>
+          <li>
+            <img src="img/gps.svg" alt="Location" class="footer__icon">
+            <span>Lviv, Ukraine</span>
+          </li>
+          <li>
+            <img src="img/inst.svg" alt="Instagram" class="footer__icon">
+            <span>weeclay</span>
+          </li>
+        </ul>
+      </div>
+      
+    </div>
+  </footer>
+</body>
+</html>
